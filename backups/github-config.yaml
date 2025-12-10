@@ -1,0 +1,58 @@
+organization:
+  name: "shyavappa-labs"
+
+team:
+  name: "platform-engineering"
+
+org_ci_contexts:
+  - "ci/reusability/build"
+  - "ci/reusability/test"
+  - "ci/security/scan"
+
+defaults:
+  admin_username: "Admin1"
+
+users:
+  - username: "Admin1"
+    org_role: "admin"
+    team_role: "maintainer"
+
+  - username: "Dev1"
+    org_role: "member"
+    team_role: "member"
+
+  - username: "Dev2"
+    org_role: "member"
+    team_role: "member"
+
+  - username: "Dev3"
+    org_role: "member"
+    team_role: "member"
+
+repositories:
+  - name: "backend-app"
+    description: "Backend application service"
+    visibility: "private"
+    branch_protection:
+      - pattern: "main"
+        required_approving_review_count: 1
+        enforce_admins: true
+        required_status_checks: ["build", "test"]
+
+  - name: "frontend-app"
+    description: "Frontend web application"
+    visibility: "private"
+    branch_protection:
+      - pattern: "main"
+        required_approving_review_count: 1
+        enforce_admins: true
+        required_status_checks: ["build", "lint"]
+
+  - name: "config"
+    description: "Shared configuration repository"
+    visibility: "private"
+    branch_protection:
+      - pattern: "main"
+        required_approving_review_count: 1
+        enforce_admins: true
+        required_status_checks: []

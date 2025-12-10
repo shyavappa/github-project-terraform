@@ -1,0 +1,23 @@
+# Terraform
+*.tfstate
+*.tfstate.backup
+.crash
+*.log
+*.backup
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+
+# Local environment variables
+env.sh
+*.env
+
+# State working files
+state-working.json
+state-working-utf8.json
+state-modified.json
+state-backup-*/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,543 @@
+{
+  "version": 4,
+  "terraform_version": "1.14.0",
+  "serial": 34,
+  "lineage": "761e90e8-8b61-4d26-c4da-d642c4325c02",
+  "outputs": {
+    "repo_urls": {
+      "value": {
+        "backend-app": "https://github.com/shyavappa-labs/backend-app",
+        "config": "https://github.com/shyavappa-labs/config",
+        "frontend-app": "https://github.com/shyavappa-labs/frontend-app"
+      },
+      "type": [
+        "object",
+        {
+          "backend-app": "string",
+          "config": "string",
+          "frontend-app": "string"
+        }
+      ]
+    }
+  },
+  "resources": [
+    {
+      "mode": "managed",
+      "type": "github_actions_secret",
+      "name": "repo_secret",
+      "provider": "provider[\"registry.terraform.io/integrations/github\"]",
+      "instances": [
+        {
+          "index_key": "backend-app",
+          "schema_version": 1,
+          "attributes": {
+            "created_at": "2025-12-10 12:17:34 +0000 UTC",
+            "destroy_on_drift": true,
+            "encrypted_value": "",
+            "id": "backend-app:REPO_SECRET",
+            "plaintext_value": "Caqut0VA+05OkjrkaZigdYc386EXUNxtVSv/xmMlUDo=",
+            "repository": "backend-app",
+            "secret_name": "REPO_SECRET",
+            "updated_at": "2025-12-10 12:17:34 +0000 UTC"
+          },
+          "sensitive_attributes": [
+            [
+              {
+                "type": "get_attr",
+                "value": "encrypted_value"
+              }
+            ],
+            [
+              {
+                "type": "get_attr",
+                "value": "plaintext_value"
+              }
+            ]
+          ],
+          "identity_schema_version": 0,
+          "private": "eyJzY2hlbWFfdmVyc2lvbiI6IjEifQ==",
+          "dependencies": [
+            "github_repository.repos"
+          ]
+        },
+        {
+          "index_key": "config",
+          "schema_version": 1,
+          "attributes": {
+            "created_at": "2025-12-10 12:17:36 +0000 UTC",
+            "destroy_on_drift": true,
+            "encrypted_value": "",
+            "id": "config:REPO_SECRET",
+            "plaintext_value": "Caqut0VA+05OkjrkaZigdYc386EXUNxtVSv/xmMlUDo=",
+            "repository": "config",
+            "secret_name": "REPO_SECRET",
+            "updated_at": "2025-12-10 12:17:36 +0000 UTC"
+          },
+          "sensitive_attributes": [
+            [
+              {
+                "type": "get_attr",
+                "value": "encrypted_value"
+              }
+            ],
+            [
+              {
+                "type": "get_attr",
+                "value": "plaintext_value"
+              }
+            ]
+          ],
+          "identity_schema_version": 0,
+          "private": "eyJzY2hlbWFfdmVyc2lvbiI6IjEifQ==",
+          "dependencies": [
+            "github_repository.repos"
+          ]
+        },
+        {
+          "index_key": "frontend-app",
+          "schema_version": 1,
+          "attributes": {
+            "created_at": "2025-12-10 12:17:38 +0000 UTC",
+            "destroy_on_drift": true,
+            "encrypted_value": "",
+            "id": "frontend-app:REPO_SECRET",
+            "plaintext_value": "Caqut0VA+05OkjrkaZigdYc386EXUNxtVSv/xmMlUDo=",
+            "repository": "frontend-app",
+            "secret_name": "REPO_SECRET",
+            "updated_at": "2025-12-10 12:17:38 +0000 UTC"
+          },
+          "sensitive_attributes": [
+            [
+              {
+                "type": "get_attr",
+                "value": "encrypted_value"
+              }
+            ],
+            [
+              {
+                "type": "get_attr",
+                "value": "plaintext_value"
+              }
+            ]
+          ],
+          "identity_schema_version": 0,
+          "private": "eyJzY2hlbWFfdmVyc2lvbiI6IjEifQ==",
+          "dependencies": [
+            "github_repository.repos"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "github_membership",
+      "name": "org_members",
+      "provider": "provider[\"registry.terraform.io/integrations/github\"]",
+      "instances": [
+        {
+          "index_key": "Admin1",
+          "schema_version": 0,
+          "attributes": {
+            "downgrade_on_destroy": false,
+            "etag": "W/\"ca191901951a70de468d2f237f184f7afea98212131803873e16ebc9579694b3\"",
+            "id": "shyavappa-labs:Admin1",
+            "role": "admin",
+            "username": "Admin1"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "bnVsbA=="
+        },
+        {
+          "index_key": "Dev1",
+          "schema_version": 0,
+          "attributes": {
+            "downgrade_on_destroy": false,
+            "etag": "W/\"4f37267b24b9e79b3adfa5ed70ef566d4f3bbf2e531964724c4e04ce1c5ac47d\"",
+            "id": "shyavappa-labs:Dev1",
+            "role": "member",
+            "username": "Dev1"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "bnVsbA=="
+        },
+        {
+          "index_key": "Dev2",
+          "schema_version": 0,
+          "attributes": {
+            "downgrade_on_destroy": false,
+            "etag": "W/\"f18f8e1217f99c969cd001aa5d5e91bbace4cdcedeb16d96635fbcbbef84d32e\"",
+            "id": "shyavappa-labs:Dev2",
+            "role": "member",
+            "username": "Dev2"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "bnVsbA=="
+        },
+        {
+          "index_key": "Dev3",
+          "schema_version": 0,
+          "attributes": {
+            "downgrade_on_destroy": false,
+            "etag": "W/\"f86350c6f38838664e5119c4411a635501241462ad8c3327743136e1fa7d5b7a\"",
+            "id": "shyavappa-labs:Dev3",
+            "role": "member",
+            "username": "Dev3"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "bnVsbA=="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "github_repository",
+      "name": "repos",
+      "provider": "provider[\"registry.terraform.io/integrations/github\"]",
+      "instances": [
+        {
+          "index_key": "backend-app",
+          "schema_version": 1,
+          "attributes": {
+            "allow_auto_merge": false,
+            "allow_merge_commit": true,
+            "allow_rebase_merge": true,
+            "allow_squash_merge": true,
+            "allow_update_branch": false,
+            "archive_on_destroy": true,
+            "archived": false,
+            "auto_init": true,
+            "default_branch": "main",
+            "delete_branch_on_merge": true,
+            "description": "Backend application service",
+            "etag": "W/\"fb5dc8459dadf6c5bb00c003f8fa3f5bfdc64ca0f193901811ab162067c10bf9\"",
+            "fork": "false",
+            "full_name": "shyavappa-labs/backend-app",
+            "git_clone_url": "git://github.com/shyavappa-labs/backend-app.git",
+            "gitignore_template": null,
+            "has_discussions": false,
+            "has_downloads": false,
+            "has_issues": true,
+            "has_projects": false,
+            "has_wiki": false,
+            "homepage_url": "",
+            "html_url": "https://github.com/shyavappa-labs/backend-app",
+            "http_clone_url": "https://github.com/shyavappa-labs/backend-app.git",
+            "id": "backend-app",
+            "ignore_vulnerability_alerts_during_read": null,
+            "is_template": false,
+            "license_template": null,
+            "merge_commit_message": "PR_TITLE",
+            "merge_commit_title": "MERGE_MESSAGE",
+            "name": "backend-app",
+            "node_id": "R_kgDOQmKB_w",
+            "pages": [],
+            "primary_language": "",
+            "private": true,
+            "repo_id": 1113752063,
+            "security_and_analysis": [],
+            "source_owner": "",
+            "source_repo": "",
+            "squash_merge_commit_message": "COMMIT_MESSAGES",
+            "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
+            "ssh_clone_url": "git@github.com:shyavappa-labs/backend-app.git",
+            "svn_url": "https://github.com/shyavappa-labs/backend-app",
+            "template": [],
+            "topics": [],
+            "visibility": "private",
+            "vulnerability_alerts": false,
+            "web_commit_signoff_required": false
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJzY2hlbWFfdmVyc2lvbiI6IjEifQ=="
+        },
+        {
+          "index_key": "config",
+          "schema_version": 1,
+          "attributes": {
+            "allow_auto_merge": false,
+            "allow_merge_commit": true,
+            "allow_rebase_merge": true,
+            "allow_squash_merge": true,
+            "allow_update_branch": false,
+            "archive_on_destroy": true,
+            "archived": false,
+            "auto_init": true,
+            "default_branch": "main",
+            "delete_branch_on_merge": true,
+            "description": "Shared configuration repository",
+            "etag": "W/\"09759abe9171723a64af7075f834f19d6e9bcd2b4476f4462993eb74c61311f6\"",
+            "fork": "false",
+            "full_name": "shyavappa-labs/config",
+            "git_clone_url": "git://github.com/shyavappa-labs/config.git",
+            "gitignore_template": null,
+            "has_discussions": false,
+            "has_downloads": false,
+            "has_issues": true,
+            "has_projects": false,
+            "has_wiki": false,
+            "homepage_url": "",
+            "html_url": "https://github.com/shyavappa-labs/config",
+            "http_clone_url": "https://github.com/shyavappa-labs/config.git",
+            "id": "config",
+            "ignore_vulnerability_alerts_during_read": null,
+            "is_template": false,
+            "license_template": null,
+            "merge_commit_message": "PR_TITLE",
+            "merge_commit_title": "MERGE_MESSAGE",
+            "name": "config",
+            "node_id": "R_kgDOQmKB1g",
+            "pages": [],
+            "primary_language": "",
+            "private": true,
+            "repo_id": 1113752022,
+            "security_and_analysis": [],
+            "source_owner": "",
+            "source_repo": "",
+            "squash_merge_commit_message": "COMMIT_MESSAGES",
+            "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
+            "ssh_clone_url": "git@github.com:shyavappa-labs/config.git",
+            "svn_url": "https://github.com/shyavappa-labs/config",
+            "template": [],
+            "topics": [],
+            "visibility": "private",
+            "vulnerability_alerts": false,
+            "web_commit_signoff_required": false
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJzY2hlbWFfdmVyc2lvbiI6IjEifQ=="
+        },
+        {
+          "index_key": "frontend-app",
+          "schema_version": 1,
+          "attributes": {
+            "allow_auto_merge": false,
+            "allow_merge_commit": true,
+            "allow_rebase_merge": true,
+            "allow_squash_merge": true,
+            "allow_update_branch": false,
+            "archive_on_destroy": true,
+            "archived": false,
+            "auto_init": true,
+            "default_branch": "main",
+            "delete_branch_on_merge": true,
+            "description": "Frontend web application",
+            "etag": "W/\"8ca9a916ec2f340fdf5536c9f28264b087034be0159f7c67d7bb9c3e03812622\"",
+            "fork": "false",
+            "full_name": "shyavappa-labs/frontend-app",
+            "git_clone_url": "git://github.com/shyavappa-labs/frontend-app.git",
+            "gitignore_template": null,
+            "has_discussions": false,
+            "has_downloads": false,
+            "has_issues": true,
+            "has_projects": false,
+            "has_wiki": false,
+            "homepage_url": "",
+            "html_url": "https://github.com/shyavappa-labs/frontend-app",
+            "http_clone_url": "https://github.com/shyavappa-labs/frontend-app.git",
+            "id": "frontend-app",
+            "ignore_vulnerability_alerts_during_read": null,
+            "is_template": false,
+            "license_template": null,
+            "merge_commit_message": "PR_TITLE",
+            "merge_commit_title": "MERGE_MESSAGE",
+            "name": "frontend-app",
+            "node_id": "R_kgDOQmKB6Q",
+            "pages": [],
+            "primary_language": "",
+            "private": true,
+            "repo_id": 1113752041,
+            "security_and_analysis": [],
+            "source_owner": "",
+            "source_repo": "",
+            "squash_merge_commit_message": "COMMIT_MESSAGES",
+            "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
+            "ssh_clone_url": "git@github.com:shyavappa-labs/frontend-app.git",
+            "svn_url": "https://github.com/shyavappa-labs/frontend-app",
+            "template": [],
+            "topics": [],
+            "visibility": "private",
+            "vulnerability_alerts": false,
+            "web_commit_signoff_required": false
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJzY2hlbWFfdmVyc2lvbiI6IjEifQ=="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "github_team",
+      "name": "primary",
+      "provider": "provider[\"registry.terraform.io/integrations/github\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "create_default_maintainer": false,
+            "description": "Primary engineering team managed by Terraform",
+            "etag": "W/\"c51b7c4d456f29187c50051e7c926d6d3c59bb0d13f17bf96f49d2c7a4e80cee\"",
+            "id": "15466196",
+            "ldap_dn": "",
+            "members_count": 0,
+            "name": "platform-engineering",
+            "node_id": "T_kwDODqj3-c4A6_7U",
+            "parent_team_id": "",
+            "parent_team_read_id": "",
+            "parent_team_read_slug": "",
+            "privacy": "closed",
+            "slug": "platform-engineering"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "bnVsbA=="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "github_team_membership",
+      "name": "team_members",
+      "provider": "provider[\"registry.terraform.io/integrations/github\"]",
+      "instances": [
+        {
+          "index_key": "Admin1",
+          "schema_version": 0,
+          "attributes": {
+            "etag": "W/\"c7ecd6e41968d87e952ae74179ce16dde311458d8ed24e1c8fa51b4099ff2323\"",
+            "id": "15466196:Admin1",
+            "role": "maintainer",
+            "team_id": "15466196",
+            "username": "Admin1"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "bnVsbA==",
+          "dependencies": [
+            "github_team.primary"
+          ]
+        },
+        {
+          "index_key": "Dev1",
+          "schema_version": 0,
+          "attributes": {
+            "etag": "W/\"196c5e046bd2721731e4ea19ae1bcd209aa241b879479e7323c3d9a747c00565\"",
+            "id": "15466196:Dev1",
+            "role": "member",
+            "team_id": "15466196",
+            "username": "Dev1"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "bnVsbA==",
+          "dependencies": [
+            "github_team.primary"
+          ]
+        },
+        {
+          "index_key": "Dev2",
+          "schema_version": 0,
+          "attributes": {
+            "etag": "W/\"d54e2cd4d1be3aec40e84e4a460cb75c24a9a63850700b231db02101696fd28c\"",
+            "id": "15466196:Dev2",
+            "role": "member",
+            "team_id": "15466196",
+            "username": "Dev2"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "bnVsbA==",
+          "dependencies": [
+            "github_team.primary"
+          ]
+        },
+        {
+          "index_key": "Dev3",
+          "schema_version": 0,
+          "attributes": {
+            "etag": "W/\"db584fcb15680b008ba12691e87694a37f193058bf58e948f0503ef83889fd9c\"",
+            "id": "15466196:Dev3",
+            "role": "member",
+            "team_id": "15466196",
+            "username": "Dev3"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "bnVsbA==",
+          "dependencies": [
+            "github_team.primary"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "github_team_repository",
+      "name": "team_repo_permissions",
+      "provider": "provider[\"registry.terraform.io/integrations/github\"]",
+      "instances": [
+        {
+          "index_key": "backend-app",
+          "schema_version": 0,
+          "attributes": {
+            "etag": "W/\"6b9876839b8a8a6ade8d6b2da3aadb144cd35903ec8d22f5f85b49523729b1e7\"",
+            "id": "15466196:backend-app",
+            "permission": "maintain",
+            "repository": "backend-app",
+            "team_id": "15466196"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "bnVsbA==",
+          "dependencies": [
+            "github_repository.repos",
+            "github_team.primary"
+          ]
+        },
+        {
+          "index_key": "config",
+          "schema_version": 0,
+          "attributes": {
+            "etag": "W/\"31eb39d725a76f3444e291b2339b7da78ee1acc649ba34e0d5199bb9c5d444bc\"",
+            "id": "15466196:config",
+            "permission": "maintain",
+            "repository": "config",
+            "team_id": "15466196"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "bnVsbA==",
+          "dependencies": [
+            "github_repository.repos",
+            "github_team.primary"
+          ]
+        },
+        {
+          "index_key": "frontend-app",
+          "schema_version": 0,
+          "attributes": {
+            "etag": "W/\"b0d92d147f1882d9fb89fa31911546691a2f0749eea4f8de6d1df3ec6517d94a\"",
+            "id": "15466196:frontend-app",
+            "permission": "maintain",
+            "repository": "frontend-app",
+            "team_id": "15466196"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "bnVsbA==",
+          "dependencies": [
+            "github_repository.repos",
+            "github_team.primary"
+          ]
+        }
+      ]
+    }
+  ],
+  "check_results": null
+}
