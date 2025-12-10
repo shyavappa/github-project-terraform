@@ -1,0 +1,25 @@
+{
+  "version": 4,
+  "terraform_version": "1.14.1",
+  "serial": 41,
+  "lineage": "761e90e8-8b61-4d26-c4da-d642c4325c02",
+  "outputs": {
+    "repo_urls": {
+      "value": {
+        "backend-app": "https://github.com/shyavappa-labs/backend-app",
+        "config": "https://github.com/shyavappa-labs/config",
+        "frontend-app": "https://github.com/shyavappa-labs/frontend-app"
+      },
+      "type": [
+        "object",
+        {
+          "backend-app": "string",
+          "config": "string",
+          "frontend-app": "string"
+        }
+      ]
+    }
+  },
+  "resources": [],
+  "check_results": null
+}
